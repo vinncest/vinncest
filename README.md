@@ -6,7 +6,7 @@
 　
 <div align="center">
   
-  ![Profile Views](https://komarev.com/ghpvc/?username=vinncest&style=flat-square&color=000000)</p>
+  ![✦](https://komarev.com/ghpvc/?username=vinncest&style=flat-square&color=000000)</p>
 
 </div>
 
